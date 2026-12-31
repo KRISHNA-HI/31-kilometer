@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1218">
+  <title>31 Kilometer</title>
+  <link rel="icon" href="./icon.svg">
+  <script type="module" crossorigin src="./assets/index-XaoNUfSq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dmp7Jtxr.css">
+</head>
+<body>
+  <canvas id="world" aria-label="Story driving game"></canvas>
+  <main id="hud" hidden></main>
+  <div id="recovery-fade" aria-hidden="true" hidden></div>
+  <div id="overlay" hidden></div>
+  <div id="load">
+    <div id="plates" aria-hidden="true">
+      <video class="bridge-film" muted playsinline loop poster="./films/bridge.jpg"></video>
+    </div>
+    <div class="bootBlock">
+      <div class="apBrand"><svg viewBox="0 0 56 36" width="64" fill="currentColor"><path d="M0 32 18 2h5L5 32zm19 0L32 10l14 22h-6l-8-13-8 13z"/><circle cx="42" cy="5" r="4" fill="#ff956e"/></svg>31 Kilometer</div>
+      <p class="routeName">Paro &nbsp; → &nbsp; Zombie Hill</p>
+    </div>
+
+    <div class="loadFooter">
+      <aside class="boarding" aria-label="Driving controls">
+        <span><kbd>W</kbd> Drive</span><span><kbd>A</kbd><kbd>D</kbd> Steer</span><span><kbd>S</kbd> Brake</span><span><kbd>R</kbd> Repair</span><span><kbd>C</kbd> Camera</span><span><kbd>Esc</kbd> Menu</span>
+      </aside>
+      <div class="loadMeter">
+        <p id="loadMessage" role="status">Loading route &amp; fleet</p>
+        <span class="loadNumber" aria-hidden="true"></span>
+        <div id="bar"></div>
+      </div>
+    </div>
+  </div>
+</body></html>
