@@ -1,0 +1,11 @@
+Tevy - CC0 1.0
+https://tevy.dev/models/casual-walker
+https://tevy.dev/models/casual-walker/v1/lod1.glb
+https://tevy.dev/models/dog-walker
+https://tevy.dev/models/dog-walker/v1/lod1.glb
+https://tevy.dev/models/hiker
+https://tevy.dev/models/hiker/v1/lod1.glb
+https://tevy.dev/models/road-worker
+https://tevy.dev/models/road-worker/v1/lod1.glb
+The bundled GLBs use transcoded textures. The motion palettes contain adapted walk and idle clips with support-leg and umbrella pose corrections. Source GLBs and conversion scripts are in tools/sidestreet.
+
