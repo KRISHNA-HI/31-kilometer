@@ -4,7 +4,7 @@
 <h1 align="center">31 Kilometer</h1>
 <p align="center"><em>Some journeys begin where words end.</em></p>
 <p align="center">
-  <a href="https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/31-Kilometer-Windows-x64.exe"><strong>Download for Windows</strong></a> &nbsp; · &nbsp;
+  <a href="https://krishna-hi.github.io/31-kilometer/"><strong>Play in your browser</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/31-Kilometer.apk"><strong>Download for Android</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/KRISHNA-HI/31-kilometer/releases/latest">Release notes</a>
 </p>
@@ -19,12 +19,12 @@ There’s a bouquet on the passenger seat and 31 kilometres of road between Paro
 
 ## Pick your keys
 
-| Edition | Download | Getting started |
+| Edition | Play | Getting started |
 | --- | --- | --- |
-| Windows x64 | [EXE · 1.08 GB](https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/31-Kilometer-Windows-x64.exe) | Open the file and allow about 1.5 GB of extra space for the first launch. The game uses [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
-| Android 8.0+ | [APK · 299 MB](https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/31-Kilometer.apk) | Install the signed APK, turn your phone sideways and tap **Begin journey**. Use an up-to-date Android System WebView and a device with WebGL 2 support. |
+| Browser | [Play now](https://krishna-hi.github.io/31-kilometer/) | Use a WebGL 2 browser with hardware acceleration. The films load as you go. |
+| Android 8.0+ | [APK · 293 MB](https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/31-Kilometer.apk) | Install the signed APK, turn your phone sideways and tap **Begin journey**. Use an up-to-date Android System WebView and a device with WebGL 2 support. |
 
-The story and films are bundled with both downloads. The Windows executable is unsigned. You can compare the [SHA-256 checksums](https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/SHA256-Native.txt) before opening either file. The Android build has been checked in touch emulation and still needs physical-device testing.
+The browser and Android editions each keep their own saves. The APK includes all the films for offline play. [Check the APK checksum](https://github.com/KRISHNA-HI/31-kilometer/releases/latest/download/SHA256.txt) before installing. Device performance varies. On Android, try **Auto** first and switch to **Low** if the drive stutters.
 
 ## A few stops along the way
 
@@ -42,7 +42,7 @@ The story and films are bundled with both downloads. The Windows executable is u
 
 On the bridge, press **H** or tap the filmstrip to hide the instruments. On a phone, the wheel and pedals still work. Tap the centre of the screen to bring everything back.
 
-| On Windows | Action |
+| Keyboard | Action |
 | --- | --- |
 | W / S · A / D | Accelerate and brake · Steer |
 | V | Toggle cruise |
@@ -76,6 +76,6 @@ At the last junction, keep right for **Zombie Hill**. Stop in the overlook at th
 
 Built on the work of [Leonxlnx and the Strada contributors](credits/LICENSE), using [Three.js](credits/THREE-LICENSE.txt) and Blender. Thanks to the [vehicle artists](credits/vehicles.txt) and [Tevy](credits/CREDITS.txt) for the people and cars along the road. See [third-party notices](credits/) for individual terms.
 
-This repository hosts the game downloads, screenshots and credits. If something goes wrong, [open an issue](https://github.com/KRISHNA-HI/31-kilometer/issues/new) with your device, the kilometre marker and what happened just before it.
+The browser game is published from the `gh-pages` branch. The Android download is available under Releases. If something goes wrong, [open an issue](https://github.com/KRISHNA-HI/31-kilometer/issues/new) with your device, the kilometre marker and what happened just before it.
 
 <p align="center"><em>Thank you for taking this journey.</em></p>
